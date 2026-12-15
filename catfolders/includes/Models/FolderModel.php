@@ -289,6 +289,23 @@ class FolderModel extends DataModel {
 			),
 			'INNER'
 		)
+		// Skip rows left behind by deleted attachments, so folders count what the library shows.
+		->join(
+			'posts as `posts`',
+			array(
+				array(
+					'key_a' => 'catf_posts.post_id',
+					'key_b' => 'posts.ID',
+				),
+			),
+			'INNER'
+		)
+		->where(
+			array(
+				'posts.post_type' => 'attachment',
+				'raw'             => "(posts.post_status = 'inherit' OR posts.post_status = 'private')",
+			)
+		)
 		->group_by( 'folder_id' );
 
 		$query = apply_filters( 'catf_folder_counter_query', $query );

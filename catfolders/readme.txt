@@ -3,8 +3,8 @@ Contributors: CatFolders
 Donate link: https://wpmediafolders.com/ 
 Tags: folders, media library, folder, media folder, gallery
 Requires at least: 5.2
-Tested up to: 7.1
-Stable tag: 2.5.7
+Tested up to: 7.2
+Stable tag: 2.5.8
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -171,6 +171,11 @@ Yes, the folder structure is site-wide and available to all users with appropria
 8. Display dynamic image galleries from selected folders beautifully
 
 == Changelog ==
+
+= Dec 9, 2026 - Version 2.5.8 =
+- Improved: Compatibility with WordPress 7.2
+- Improved: Compatibility with PHP 8.5
+- Fixed: Folder counts including files that were already deleted
 
 = Oct 1, 2026 - Version 2.5.7 =
 - New: Folders for the Plugins screen (PRO version)

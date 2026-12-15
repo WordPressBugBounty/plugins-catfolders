@@ -4,75 +4,42 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticIniteaac1e713e5d3adf92cfdffc7318e29d
+class ComposerStaticInit9abf8f87a2c5c4b7e188ea1ffc3974a6
 {
     public static $files = array (
-        '0e6d7bf4a5811bfa5cf40c5ccd6fae6a' => __DIR__ . '/..' . '/symfony/polyfill-mbstring/bootstrap.php',
         '11298418fac2d36d6d38c7c3efc5b206' => __DIR__ . '/..' . '/10quality/wp-query-builder/src/Lib/functions.php',
     );
 
     public static $prefixLengthsPsr4 = array (
-        'e' =>
+        'e' => 
         array (
             'enshrined\\svgSanitize\\' => 22,
         ),
-        'Z' =>
-        array (
-            'ZipStream\\' => 10,
-        ),
-        'T' =>
+        'T' => 
         array (
             'TenQuality\\WP\\Database\\' => 23,
             'TenQuality\\Data\\' => 16,
         ),
-        'S' =>
-        array (
-            'Symfony\\Polyfill\\Mbstring\\' => 26,
-        ),
-        'P' =>
-        array (
-            'Psr\\Http\\Message\\' => 17,
-        ),
-        'M' =>
-        array (
-            'MyCLabs\\Enum\\' => 13,
-        ),
-        'C' =>
+        'C' => 
         array (
             'CatFolders\\' => 11,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'enshrined\\svgSanitize\\' =>
+        'enshrined\\svgSanitize\\' => 
         array (
             0 => __DIR__ . '/..' . '/enshrined/svg-sanitize/src',
         ),
-        'ZipStream\\' =>
-        array (
-            0 => __DIR__ . '/..' . '/maennchen/zipstream-php/src',
-        ),
-        'TenQuality\\WP\\Database\\' =>
+        'TenQuality\\WP\\Database\\' => 
         array (
             0 => __DIR__ . '/..' . '/10quality/wp-query-builder/src',
         ),
-        'TenQuality\\Data\\' =>
+        'TenQuality\\Data\\' => 
         array (
             0 => __DIR__ . '/..' . '/10quality/php-data-model/src',
         ),
-        'Symfony\\Polyfill\\Mbstring\\' =>
-        array (
-            0 => __DIR__ . '/..' . '/symfony/polyfill-mbstring',
-        ),
-        'Psr\\Http\\Message\\' =>
-        array (
-            0 => __DIR__ . '/..' . '/psr/http-message/src',
-        ),
-        'MyCLabs\\Enum\\' =>
-        array (
-            0 => __DIR__ . '/..' . '/myclabs/php-enum/src',
-        ),
-        'CatFolders\\' =>
+        'CatFolders\\' => 
         array (
             0 => __DIR__ . '/../..' . '/includes',
         ),
@@ -80,15 +47,35 @@ class ComposerStaticIniteaac1e713e5d3adf92cfdffc7318e29d
 
     public static $classMap = array (
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
-        'Stringable' => __DIR__ . '/..' . '/myclabs/php-enum/stubs/Stringable.php',
+        'TenQuality\\Data\\Collection' => __DIR__ . '/..' . '/10quality/php-data-model/src/Collection.php',
+        'TenQuality\\Data\\Contracts\\Arrayable' => __DIR__ . '/..' . '/10quality/php-data-model/src/Contracts/Arrayable.php',
+        'TenQuality\\Data\\Contracts\\JSONable' => __DIR__ . '/..' . '/10quality/php-data-model/src/Contracts/JSONable.php',
+        'TenQuality\\Data\\Contracts\\Stringable' => __DIR__ . '/..' . '/10quality/php-data-model/src/Contracts/Stringable.php',
+        'TenQuality\\Data\\Model' => __DIR__ . '/..' . '/10quality/php-data-model/src/Model.php',
+        'TenQuality\\Data\\Traits\\CastTrait' => __DIR__ . '/..' . '/10quality/php-data-model/src/Traits/CastTrait.php',
+        'TenQuality\\Data\\Traits\\DataTrait' => __DIR__ . '/..' . '/10quality/php-data-model/src/Traits/DataTrait.php',
+        'TenQuality\\WP\\Database\\Abstracts\\DataModel' => __DIR__ . '/..' . '/10quality/wp-query-builder/src/Abstracts/DataModel.php',
+        'TenQuality\\WP\\Database\\QueryBuilder' => __DIR__ . '/..' . '/10quality/wp-query-builder/src/QueryBuilder.php',
+        'TenQuality\\WP\\Database\\Traits\\DataModelTrait' => __DIR__ . '/..' . '/10quality/wp-query-builder/src/Traits/DataModelTrait.php',
+        'enshrined\\svgSanitize\\ElementReference\\Resolver' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/ElementReference/Resolver.php',
+        'enshrined\\svgSanitize\\ElementReference\\Subject' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/ElementReference/Subject.php',
+        'enshrined\\svgSanitize\\ElementReference\\Usage' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/ElementReference/Usage.php',
+        'enshrined\\svgSanitize\\Exceptions\\NestingException' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/Exceptions/NestingException.php',
+        'enshrined\\svgSanitize\\Helper' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/Helper.php',
+        'enshrined\\svgSanitize\\Sanitizer' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/Sanitizer.php',
+        'enshrined\\svgSanitize\\data\\AllowedAttributes' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/data/AllowedAttributes.php',
+        'enshrined\\svgSanitize\\data\\AllowedTags' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/data/AllowedTags.php',
+        'enshrined\\svgSanitize\\data\\AttributeInterface' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/data/AttributeInterface.php',
+        'enshrined\\svgSanitize\\data\\TagInterface' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/data/TagInterface.php',
+        'enshrined\\svgSanitize\\data\\XPath' => __DIR__ . '/..' . '/enshrined/svg-sanitize/src/data/XPath.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticIniteaac1e713e5d3adf92cfdffc7318e29d::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticIniteaac1e713e5d3adf92cfdffc7318e29d::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticIniteaac1e713e5d3adf92cfdffc7318e29d::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit9abf8f87a2c5c4b7e188ea1ffc3974a6::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit9abf8f87a2c5c4b7e188ea1ffc3974a6::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit9abf8f87a2c5c4b7e188ea1ffc3974a6::$classMap;
 
         }, null, ClassLoader::class);
     }

@@ -4,7 +4,7 @@ Donate link: https://wpmediafolders.com/
 Tags: folders, media library, folder, media folder, gallery
 Requires at least: 5.2
 Tested up to: 7.2
-Stable tag: 2.5.8
+Stable tag: 2.5.9
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -171,6 +171,15 @@ Yes, the folder structure is site-wide and available to all users with appropria
 8. Display dynamic image galleries from selected folders beautifully
 
 == Changelog ==
+
+= Dec 18, 2026 - Version 2.5.9 =
+- Added: Tooltips for the folder toolbar, sidebar toggle and list/grid view icons in the media library
+- Improved: WCAG Accessibility: the sidebar toggle can be used with the keyboard and screen readers
+- Improved: Compatibility with WordPress 7.2 client-side media processing in the media library
+- Fixed: Search term lost when switching between list and grid view in the media library
+- Fixed: Sidebar collapsing again on the next page after being expanded
+- Fixed: Uploaded files not going into the selected folder on WordPress 7.2
+- Fixed: Selected folder ignored when uploading with the browser uploader
 
 = Dec 9, 2026 - Version 2.5.8 =
 - Improved: Compatibility with WordPress 7.2

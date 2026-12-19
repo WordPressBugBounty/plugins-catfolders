@@ -195,6 +195,8 @@ class I18n {
 				'enable_folders_for_plugins_helper'     => __( 'Organize the Installed Plugins screen into folders.', 'catfolders' ),
 				'sort'                                  => __( 'Sort', 'catfolders' ),
 				'more_options'                          => __( 'More options', 'catfolders' ),
+				'collapse_folders'                      => __( 'Close folders panel', 'catfolders' ),
+				'expand_folders'                        => __( 'Open folders panel', 'catfolders' ),
 				'search_folders'                        => __( 'Search folders', 'catfolders' ),
 				'folder_name'                           => __( 'Folder name', 'catfolders' ),
 				/* translators: %1$s: folder name, %2$d: number of items inside the folder. */

@@ -11,14 +11,14 @@
     ]
   },
   "main.tsx": {
-    "file": "main.e2797e6d.js",
+    "file": "main.4520c7f6.js",
     "src": "main.tsx",
     "isEntry": true,
     "imports": [
       "_SettingBanner.14964b4d.js"
     ],
     "css": [
-      "main.fd8614ca.css"
+      "main.7fa285b7.css"
     ]
   },
   "_SettingBanner.14964b4d.js": {
@@ -36,7 +36,7 @@
     "src": "admin.css"
   },
   "main.css": {
-    "file": "main.fd8614ca.css",
+    "file": "main.7fa285b7.css",
     "src": "main.css"
   }
 }

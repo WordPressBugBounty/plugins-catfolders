@@ -53,6 +53,8 @@ class WPMedia extends Base {
 <div class="catf-upload-inline">
 	<label for="catf"><?php esc_html_e( 'Choose folder: ', 'catfolders' ); ?></label>
 	<div id="catf-folder-selector" class="catf-folder-selector" name="catf"></div>
+	<?php // The browser uploader posts the form itself, so the chosen folder needs a real field. ?>
+	<input type="hidden" name="catf" id="catf-upload-folder" value="" />
 </div>
 		<?php
 	}
@@ -145,7 +147,13 @@ class WPMedia extends Base {
 					$parent = 0; //important
 				}
 				if ( 0 === $parent && isset( $catf[1] ) && '' !== $catf[1] ) {
+					// WP 7.2+ client-side uploads run in parallel, so two files from the
+					// same dropped directory could both miss the folder and create it twice.
+					global $wpdb;
+					$lock = $wpdb->prefix . 'catf_create_folder';
+					$wpdb->get_var( $wpdb->prepare( 'SELECT GET_LOCK(%s, 10)', $lock ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 					$parent = FolderModel::create_or_get( $catf[1], 0 );
+					$wpdb->get_var( $wpdb->prepare( 'SELECT RELEASE_LOCK(%s)', $lock ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 				}
 			}
 			FolderModel::set_attachments( $parent, array( $post_id ), false );
